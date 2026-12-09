@@ -182,7 +182,10 @@ void loop()
 ```
 
 ## Circuit Connections
-<img width="947" height="840" alt="image" src="https://github.com/user-attachments/assets/63667fff-5315-4943-b962-7417a40b6884" />
+<img width="765" height="488" alt="image" src="https://github.com/user-attachments/assets/2eb34dfd-44a4-4554-9b30-f6b6e8b553ea" />
+
+## Output:
+<img width="946" height="230" alt="Screenshot 2026-12-09 110251" src="https://github.com/user-attachments/assets/f527cb98-0874-41ef-ad1f-8f7aefeb8c71" />
 
 
 ### Potentiometer – LDR Simulation
